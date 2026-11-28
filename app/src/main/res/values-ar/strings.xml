@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">تعلم بسهولة</string>
+    <string name="settings">الإعدادات</string>
+    <string name="settings_subtitle">خصص تجربة التعلم حسب رغبتك</string>
+    <string name="language">لغة التطبيق</string>
+    <string name="english">الإنجليزية</string>
+    <string name="arabic">العربية</string>
+    <string name="text_size">حجم الخط</string>
+    <string name="small">صغير</string>
+    <string name="medium">متوسط</string>
+    <string name="large">كبير</string>
+    <string name="save_settings">حفظ الإعدادات</string>
+    <string name="back_to_home">العودة إلى الصفحة الرئيسية</string>
+    <string name="settings_saved">تم حفظ الإعدادات</string>
+    <string name="home_subtitle">تعلم البرمجة بالسرعة التي تناسبك</string>
+    <string name="lessons">الدروس التعليمية</string>
+    <string name="title1">١. المتغيرات</string>
+    <string name="body1">المتغير هو مكان لتخزين قيمة يمكن للبرنامج استخدامها أو تغييرها. مثلًا، يخزن int score = 10 الرقم 10 في متغير اسمه score.</string>
+    <string name="title2">٢. الجمل الشرطية</string>
+    <string name="body2">تسمح جملة if للبرنامج باتخاذ قرار. فإذا حصل الطالب على علامة 50 أو أكثر، يمكن للبرنامج عرض نتيجة النجاح.</string>
+    <string name="title3">٣. الحلقات التكرارية</string>
+    <string name="body3">تكرر الحلقة مجموعة من التعليمات إلى أن يتحقق شرط معين. ويمكن استخدام for لطباعة الأرقام من 1 إلى 5 دون كتابة أمر طباعة منفصل لكل رقم.</string>
+    <string name="open_settings">الإعدادات</string>
+</resources>

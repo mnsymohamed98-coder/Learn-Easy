@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">LearnEasy</string>
+    <string name="settings">Settings</string>
+    <string name="settings_subtitle">Customize your experience</string>
+    <string name="language">Application Language</string>
+    <string name="english">English</string>
+    <string name="arabic">العربية</string>
+    <string name="text_size">Text Size</string>
+    <string name="small">Small</string>
+    <string name="medium">Medium</string>
+    <string name="large">Large</string>
+    <string name="save_settings">Save Settings</string>
+    <string name="back_to_home">Back to Home ←</string>
+    <string name="settings_saved">Settings saved</string>
+    <string name="home_subtitle">Learn programming at your own pace</string>
+    <string name="lessons">Your Lessons</string>
+    <string name="title1">01 · Variables</string>
+    <string name="body1">A variable stores a value that a program can use or change. For example, int score = 10; stores the number 10 in a variable named score.</string>
+    <string name="title2">02 · Conditions</string>
+    <string name="body2">An if statement lets a program make a decision. If a student has a score of 50 or more, the program can display a passing result.</string>
+    <string name="title3">03 · Loops</string>
+    <string name="body3">A loop repeats instructions until a condition is met. A for loop can print the numbers from 1 to 5 without writing five separate print statements.</string>
+    <string name="open_settings">Settings</string>
+</resources>
